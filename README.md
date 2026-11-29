@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=200&section=header&text=Halo%2C%20Saya%20Adam%20Malik%20Ibrahim!&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20Web%20%26%20Backend%20Enthusiast&descAlignY=58&descAlign=50" width="100%" />
+  <img src="https://svg-banners.vercel.app/api?type=origin&text1=Adam%20Malik%20Ibrahim&text2=Full-Stack%20Web%20%26%20Backend%20Developer&width=800&height=200" width="100%" />
 </div>
 
 <div align="center">
