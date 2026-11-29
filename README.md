@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://svg-banners.vercel.app/api?type=origin&text1=Adam%20Malik%20Ibrahim&text2=Full-Stack%20Web%20%26%20Backend%20Developer&width=800&height=200" width="100%" />
+  <img src="https://svg-banners.vercel.app/api?type=origin&text1=Adam%20Malik%20Ibrahim&text2=Full-Stack%20Web%20and%20Backend%20Developer&width=800&height=200" width="100%" />
 </div>
 
 <div align="center">
