@@ -12,11 +12,11 @@
 
 ### 🚀 Tentang Saya
 
-- 🔭 Saat ini sedang fokus mengembangkan **[Nama Project / Fokus Saat Ini]**
+- 🔭 Saat ini sedang fokus mengembangkan **Website**
 - 🌱 Sedang mendalami arsitektur backend dengan **Go (Gin)** dan frontend modern dengan **React + Vite**
-- 👯 Terbuka untuk kolaborasi pada project **Web Development, REST API, atau Open Source**
+- 👯 Terbuka untuk kolaborasi pada project **Web Development, REST API**
 - 💬 Tanya saya seputar **JavaScript, PHP, Python, atau Golang**
-- 📫 Hubungi saya di: **[Email Kamu]**
+- 📫 Hubungi saya di: **-**
 
 ---
 
@@ -65,14 +65,14 @@
 ### 📊 Statistik GitHub
 
 <div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=[USERNAME_GITHUB_KAMU]&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=[USERNAME_GITHUB_KAMU]&layout=compact&langs_count=6&theme=tokyonight&hide_border=true"/>
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=admlikkDev&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=admlikkDev&layout=compact&langs_count=6&theme=tokyonight&hide_border=true"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=[USERNAME_GITHUB_KAMU]&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=admlikkDev&theme=tokyonight&hide_border=true" />
 </div>
 
 ---
@@ -80,22 +80,22 @@
 ### 🌐 Terhubung Dengan Saya
 
 <div align="left">
-  <a href="[Link_LinkedIn_Kamu]" target="_blank">
+  <!-- <a href="[Link_LinkedIn_Kamu]" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="[Link_Instagram_Kamu]" target="_blank">
+  </a> -->
+  <a href="https://www.instagram.com/admlikk" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
-  <a href="[Link_Portfolio_Kamu]" target="_blank">
+  <!-- <a href="[Link_Portfolio_Kamu]" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" />
-  </a>
-  <a href="mailto:[Email_Kamu]">
+  </a> -->
+  <!-- <a href="mailto:[Email_Kamu]">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+  </a> -->
 </div>
 
 ---
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=[USERNAME_GITHUB_KAMU]&label=Profile%20Views&color=70a5fd&style=flat-square" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=admlikkDev&label=Profile%20Views&color=70a5fd&style=flat-square" alt="Profile Views" />
 </div>
