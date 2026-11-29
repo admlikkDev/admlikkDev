@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:70a5fd&height=200&section=header&text=Halo,%20Saya%20Adam%20Malik%20Ibrahim!&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20|%20Web%20%26%20Backend%20Enthusiast&descAlignY=58&descAlign=50" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=200&section=header&text=Halo%2C%20Saya%20Adam%20Malik%20Ibrahim!&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20Web%20%26%20Backend%20Enthusiast&descAlignY=58&descAlign=50" width="100%" />
 </div>
 
 <div align="center">
@@ -54,9 +54,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/[USERNAME_GITHUB_KAMU]/[USERNAME_GITHUB_KAMU]/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/[USERNAME_GITHUB_KAMU]/[USERNAME_GITHUB_KAMU]/output/pacman-contribution-graph.svg">
-    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/[USERNAME_GITHUB_KAMU]/[USERNAME_GITHUB_KAMU]/output/pacman-contribution-graph.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/admlikkDev/admlikkDev/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/admlikkDev/admlikkDev/output/pacman-contribution-graph.svg">
+    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/admlikkDev/admlikkDev/output/pacman-contribution-graph.svg">
   </picture>
 </div>
 
