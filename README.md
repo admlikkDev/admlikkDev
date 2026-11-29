@@ -1,90 +1,101 @@
 <div align="center">
-  <br />
-  <h1>ADAM MALIK IBRAHIM</h1>
-  <p>
-    <img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=E5E5E5&center=true&vCenter=true&width=500&lines=Full-Stack+Web+%26+Backend+Developer;Building+clean%2C+scalable+systems;React+%E2%80%A2+Laravel+%E2%80%A2+Go](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=E5E5E5&center=true&vCenter=true&width=500&lines=Full-Stack+Web+%26+Backend+Developer;Building+clean%2C+scalable+systems;React+%E2%80%A2+Laravel+%E2%80%A2+Go)" alt="Typing SVG" />
-  </p>
-  <p>
-    <a href="[https://www.instagram.com/admlikk](https://www.instagram.com/admlikk)" target="_blank">
-      <img src="[https://img.shields.io/badge/Instagram-111111?style=flat-square&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-111111?style=flat-square&logo=instagram&logoColor=white)" />
-    </a>
-    <a href="[https://github.com/admlikkDev](https://github.com/admlikkDev)" target="_blank">
-      <img src="[https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=white)" />
-    </a>
-  </p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=200&section=header&text=Halo%2C%20Saya%20Adam%20Malik%20Ibrahim!&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20Web%20%26%20Backend%20Enthusiast&descAlignY=58&descAlign=50" width="100%" />
 </div>
 
-<br />
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=F7DF1E&center=true&vCenter=true&width=650&lines=Full-Stack+Web+%26+Backend+Developer;Building+scalable+apps+with+React,+Laravel+%26+Go;Always+learning+and+exploring+new+tech!" alt="Typing SVG" />
+  </a>
+</div>
 
-### About Me
+<br/>
 
-<pre>
-role: Full-Stack Web & Backend Developer
-focus: Web Architecture & RESTful APIs
-currently_learning: Go (Gin) & React + Vite
-collaboration: Open for web development & backend projects
-ask_me_about: JavaScript, PHP, Python, Go
-</pre>
+### 🚀 Tentang Saya
 
-<br />
+- 🔭 Saat ini sedang fokus mengembangkan **Website**
+- 🌱 Sedang mendalami arsitektur backend dengan **Go (Gin)** dan frontend modern dengan **React + Vite**
+- 👯 Terbuka untuk kolaborasi pada project **Web Development, REST API**
+- 💬 Tanya saya seputar **JavaScript, PHP, Python, atau Golang**
+- 📫 Hubungi saya di: **-**
 
-### Tech Stack
+---
 
-**Languages**
-<p>
-  <img src="[https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=white)" />
-  <img src="[https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3&logoColor=white)" />
-  <img src="[https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=white](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=white)" />
-  <img src="[https://img.shields.io/badge/PHP-111111?style=for-the-badge&logo=php&logoColor=white](https://img.shields.io/badge/PHP-111111?style=for-the-badge&logo=php&logoColor=white)" />
-  <img src="[https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=white)" />
-  <img src="[https://img.shields.io/badge/Go-111111?style=for-the-badge&logo=go&logoColor=white](https://img.shields.io/badge/Go-111111?style=for-the-badge&logo=go&logoColor=white)" />
+### 🛠️ Tech Stack & Tools
+
+#### **Languages**
+<p align="left">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
 </p>
 
-**Frameworks & Libraries**
-<p>
-  <img src="[https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=white](https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=white)" />
-  <img src="[https://img.shields.io/badge/Vite-111111?style=for-the-badge&logo=vite&logoColor=white](https://img.shields.io/badge/Vite-111111?style=for-the-badge&logo=vite&logoColor=white)" />
-  <img src="[https://img.shields.io/badge/Laravel-111111?style=for-the-badge&logo=laravel&logoColor=white](https://img.shields.io/badge/Laravel-111111?style=for-the-badge&logo=laravel&logoColor=white)" />
-  <img src="[https://img.shields.io/badge/Gin-111111?style=for-the-badge&logo=go&logoColor=white](https://img.shields.io/badge/Gin-111111?style=for-the-badge&logo=go&logoColor=white)" />
+#### **Frameworks & Libraries**
+<p align="left">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gin-008ECF?style=for-the-badge&logo=go&logoColor=white" />
 </p>
 
-**Tools**
-<p>
-  <img src="[https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=white)" />
-  <img src="[https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white)" />
-  <img src="[https://img.shields.io/badge/VS_Code-111111?style=for-the-badge&logo=visual-studio-code&logoColor=white](https://img.shields.io/badge/VS_Code-111111?style=for-the-badge&logo=visual-studio-code&logoColor=white)" />
-  <img src="[https://img.shields.io/badge/Postman-111111?style=for-the-badge&logo=postman&logoColor=white](https://img.shields.io/badge/Postman-111111?style=for-the-badge&logo=postman&logoColor=white)" />
+#### **Tools**
+<p align="left">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
 </p>
 
-<br />
+---
 
-### Contribution Activity
+### 👾 Pac-Man Contribution Graph
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/admlikkDev/admlikkDev/output/pacman-contribution-graph-dark.svg](https://raw.githubusercontent.com/admlikkDev/admlikkDev/output/pacman-contribution-graph-dark.svg)">
-    <source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/admlikkDev/admlikkDev/output/pacman-contribution-graph.svg](https://raw.githubusercontent.com/admlikkDev/admlikkDev/output/pacman-contribution-graph.svg)">
-    <img alt="pacman contribution graph" src="[https://raw.githubusercontent.com/admlikkDev/admlikkDev/output/pacman-contribution-graph.svg](https://raw.githubusercontent.com/admlikkDev/admlikkDev/output/pacman-contribution-graph.svg)">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/admlikkDev/admlikkDev/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/admlikkDev/admlikkDev/output/pacman-contribution-graph.svg">
+    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/admlikkDev/admlikkDev/output/pacman-contribution-graph.svg">
   </picture>
 </div>
 
-<br />
+---
 
-### GitHub Metrics
+### 📊 Statistik GitHub
 
 <div align="center">
-  <img height="170em" src="[https://github-readme-stats.vercel.app/api?username=admlikkDev&show_icons=true&bg_color=0D1117&title_color=FFFFFF&text_color=A3A3A3&icon_color=FFFFFF&border_color=262626&include_all_commits=true&count_private=true](https://github-readme-stats.vercel.app/api?username=admlikkDev&show_icons=true&bg_color=0D1117&title_color=FFFFFF&text_color=A3A3A3&icon_color=FFFFFF&border_color=262626&include_all_commits=true&count_private=true)" />
-  <img height="170em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=admlikkDev&layout=compact&langs_count=6&bg_color=0D1117&title_color=FFFFFF&text_color=A3A3A3&border_color=262626](https://github-readme-stats.vercel.app/api/top-langs/?username=admlikkDev&layout=compact&langs_count=6&bg_color=0D1117&title_color=FFFFFF&text_color=A3A3A3&border_color=262626)" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=admlikkDev&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=admlikkDev&layout=compact&langs_count=6&theme=tokyonight&hide_border=true"/>
 </div>
 
-<br />
+<br/>
 
 <div align="center">
-  <img src="[https://github-readme-streak-stats.herokuapp.com/?user=admlikkDev&background=0D1117&border=262626&stroke=262626&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=A3A3A3&sideLabels=A3A3A3&dates=737373](https://github-readme-streak-stats.herokuapp.com/?user=admlikkDev&background=0D1117&border=262626&stroke=262626&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=A3A3A3&sideLabels=A3A3A3&dates=737373)" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=admlikkDev&theme=tokyonight&hide_border=true" />
 </div>
 
-<br />
+---
+
+### 🌐 Terhubung Dengan Saya
+
+<div align="left">
+  <!-- <a href="[Link_LinkedIn_Kamu]" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a> -->
+  <a href="https://www.instagram.com/admlikk" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <!-- <a href="[Link_Portfolio_Kamu]" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" />
+  </a> -->
+  <!-- <a href="mailto:[Email_Kamu]">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a> -->
+</div>
+
+---
 
 <div align="center">
-  <img src="[https://komarev.com/ghpvc/?username=admlikkDev&label=VIEWS&color=111111&style=flat-square](https://komarev.com/ghpvc/?username=admlikkDev&label=VIEWS&color=111111&style=flat-square)" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=admlikkDev&label=Profile%20Views&color=70a5fd&style=flat-square" alt="Profile Views" />
 </div>
